@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Migraine Ease</title>
+  <meta name="description" content="Migraine Ease Privacy Policy and Android permissions disclosure. Local-first storage, zero ads, zero accounts, optional Open-Meteo HTTPS city forecasts.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://spendsense-track.github.io/migraine-ease/privacy-policy.html">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://spendsense-track.github.io/migraine-ease/" },
+      { "@type": "ListItem", "position": 2, "name": "Privacy Policy", "item": "https://spendsense-track.github.io/migraine-ease/privacy-policy.html" }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+          <rect width="36" height="36" rx="10" fill="#8A80E8" fill-opacity="0.18" stroke="#8A80E8" stroke-width="1.8"/>
+          <circle cx="18" cy="18" r="9.5" fill="none" stroke="#8A80E8" stroke-width="2.6" stroke-dasharray="46 14" stroke-linecap="round"/>
+          <circle cx="18" cy="18" r="4" fill="#38B2AC"/>
+        </svg>
+        <span>
+          Migraine Ease
+          <span class="brand-sub">Legal &amp; Policies</span>
+        </span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="privacy-policy.html" class="active">Privacy Policy</a>
+        <a href="terms-of-use.html">Terms of Use</a>
+        <a href="disclaimer.html">Disclaimer</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch theme">☀ Light</button>
+        <button class="icon-btn menu-btn" id="menuToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="legal-hero">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a> / <span>Privacy Policy</span>
+      </div>
+      <h1>Privacy Policy</h1>
+      <p>How Migraine Ease protects your personal wellness diary and explains every Android permission.</p>
+      <div class="legal-tabs">
+        <a href="disclaimer.html">Wellness Disclaimer</a>
+        <a href="privacy-policy.html" class="active">Privacy Policy</a>
+        <a href="terms-of-use.html">Terms of Use</a>
+      </div>
+    </section>
+
+    <div class="legal-stack">
+      <div class="legal-meta">
+        <strong>Effective Date:</strong> December 24, 2026 &nbsp;·&nbsp;
+        <strong>App:</strong> Migraine Ease v1.0.0 (<code>com.naeem.migraineease</code>)
+      </div>
+
+      <article class="card">
+        <h3>1. Local-First Privacy Promise</h3>
+        <p>Migraine Ease respects your privacy by design. There is no cloud database operated by us, no user account registration, no advertising SDK, and no third-party behavioral tracking inside the app.</p>
+      </article>
+
+      <article class="card">
+        <h3>2. Information Stored Only on Your Device</h3>
+        <p>Your optional first name, region choice, hydration and sleep goals, episode diary entries, pain zones, comfort notes, custom tags, routine schedules, appointment notes, and audio preferences are stored exclusively in local on-device storage (AsyncStorage) on your phone. Android automatic cloud backup is turned off (<code>android:allowBackup="false"</code>) to keep sensitive diary logs from silently uploading to external backup servers.</p>
+      </article>
+
+      <article class="card">
+        <h3>3. Optional Weather &amp; Pressure Lookup</h3>
+        <p>If you manually search a city or tap a quick-city chip in the Weather Forecast tool, Migraine Ease sends only the city name or chosen city coordinates directly to Open-Meteo (<code>api.open-meteo.com</code> / <code>geocoding-api.open-meteo.com</code>) over encrypted HTTPS to display temperature, humidity, and barometric pressure. Your device GPS location is never requested, and none of your diary notes are included in any network request.</p>
+      </article>
+
+      <article class="card">
+        <h3>4. Zero Accounts, Ads &amp; Data Selling</h3>
+        <p>We do not sell, rent, trade, or share your personal information with data brokers, advertisers, or external analytics networks. All features in Migraine Ease are free with zero subscription tracking or payment collection.</p>
+      </article>
+
+      <article class="card">
+        <h3>5. Android Permissions &amp; Google Play Data Safety</h3>
+        <p>Migraine Ease requests only minimal permissions. Invasive permissions such as GPS location, camera, microphone, contacts, SMS, call logs, exact-alarm bypasses, advertising ID, and installed-app lists are never requested.</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Permission / Feature</th>
+                <th>Type</th>
+                <th>Purpose</th>
+                <th>Control</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>INTERNET</code></td>
+                <td><span class="badge">Optional Feature</span></td>
+                <td>Optional city search and 7-day barometric pressure forecast through Open-Meteo over encrypted HTTPS.</td>
+                <td>Zero GPS, ads, analytics, or account sync.</td>
+              </tr>
+              <tr>
+                <td><code>POST_NOTIFICATIONS</code></td>
+                <td><span class="badge">Android 13+ Runtime</span></td>
+                <td>Optional local alarms for hydration sips, evening diary check-ins, and routines you choose to schedule.</td>
+                <td>Requested only when enabling a reminder. Turn off anytime.</td>
+              </tr>
+              <tr>
+                <td><code>RECEIVE_BOOT_COMPLETED</code></td>
+                <td><span class="badge">Alarm Restore</span></td>
+                <td>Re-arms saved local reminders after device restart so scheduled nudges keep arriving on time.</td>
+                <td>Runs briefly on boot strictly for your saved on-device alarm list.</td>
+              </tr>
+              <tr>
+                <td>Do Not Disturb Settings</td>
+                <td><span class="badge">Shortcut Only</span></td>
+                <td>Opens Android Do Not Disturb settings only after you tap confirm in a consent dialog.</td>
+                <td>No special permission claimed; never alters other apps.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>6. Backups, Exports &amp; Sharing Control</h3>
+        <p>PDF diary summaries, plain-text notes, and JSON backups are generated locally on your device only when you tap Share or Export. Temporary PDF files live inside the app cache folder protected by Android <code>FileProvider</code> and are shared exclusively to the destination app you select.</p>
+      </article>
+
+      <article class="card">
+        <h3>7. Data Retention &amp; Instant Deletion</h3>
+        <p>Your diary remains on your device for as long as you choose to keep it. You can permanently erase all saved diary data, logs, and settings anytime using <strong>Settings → Clear All Diary Data</strong> (with two-tap confirmation), or by clearing app storage / uninstalling the app from Android.</p>
+      </article>
+
+      <article class="card">
+        <h3>8. Age Notice &amp; Policy Updates</h3>
+        <p>Migraine Ease is intended for users aged 13 and older (or with parent/guardian guidance where required by local law). If future updates introduce new data practices, this policy and the Google Play Data Safety form will be updated together with a new effective date.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p class="copyright">© 2026 Naeem Liaqat · Migraine Ease v1.0.0</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms-of-use.html">Terms of Use</a>
+        <a href="disclaimer.html">Disclaimer</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
