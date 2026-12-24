@@ -144,6 +144,22 @@ a:hover {
   text-decoration: none;
 }
 
+.brand-logo {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: block;
+  flex-shrink: 0;
+}
+
+.hero-app-icon {
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  display: block;
+  flex-shrink: 0;
+}
+
 .brand-sub {
   display: block;
   font-family: 'Plus Jakarta Sans', sans-serif;
